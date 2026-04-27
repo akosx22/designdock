@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Szolgáltatások — Designdock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <symbol id="i-tervezes" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><rect x="3" y="3" width="26" height="26"/><line x1="3" y1="14" x2="20" y2="14"/><line x1="20" y1="14" x2="20" y2="29"/><line x1="11" y1="3" x2="11" y2="14"/></g><rect x="22" y="16" width="5" height="5" fill="currentColor"/><rect x="5" y="5" width="4" height="7" fill="currentColor"/></symbol>
+    <symbol id="i-tanacsadas" viewBox="0 0 32 32"><rect x="3" y="5" width="17" height="13" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><rect x="12" y="13" width="17" height="13"/></g><rect x="6" y="8" width="3" height="2" fill="#F4F1EA"/><rect x="11" y="8" width="9" height="2" fill="#F4F1EA"/></symbol>
+    <symbol id="i-tavtervezes" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><rect x="3" y="4" width="26" height="18"/><line x1="11" y1="29" x2="21" y2="29"/><line x1="16" y1="22" x2="16" y2="29"/></g><polygon points="11,9 11,18 15,15 18,18 19,17 16,14 19,12" fill="currentColor"/></symbol>
+    <symbol id="i-online" viewBox="0 0 32 32"><path d="M3 4 H29 V22 H14 L7 28 V22 H3 Z" fill="currentColor"/><rect x="7" y="9" width="12" height="2" fill="#F4F1EA"/><rect x="7" y="13" width="18" height="2" fill="#F4F1EA"/><rect x="7" y="17" width="9" height="2" fill="#F4F1EA"/></symbol>
+    <symbol id="i-kivitelezes" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><line x1="3" y1="29" x2="18" y2="14"/></g><polygon points="14,3 28,3 28,11 21,18 14,11" fill="currentColor"/><rect x="2" y="26" width="6" height="6" fill="currentColor"/></symbol>
+    <symbol id="i-kapcsolat" viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" fill="currentColor"/><polyline points="3,6 16,18 29,6" fill="none" stroke="#F4F1EA" stroke-width="3" stroke-linejoin="miter"/><line x1="3" y1="26" x2="13" y2="16" stroke="#F4F1EA" stroke-width="2"/><line x1="29" y1="26" x2="19" y2="16" stroke="#F4F1EA" stroke-width="2"/></symbol>
+    <symbol id="s-fb" viewBox="0 0 32 32" fill="currentColor"><path d="M22 4 H19 a6 6 0 0 0 -6 6 V13 H9 V18 H13 V28 H18 V18 H22 L23 13 H18 V11 a1 1 0 0 1 1 -1 H22 Z"/></symbol>
+    <symbol id="s-ig" viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3"/><rect x="20" y="8" width="3" height="3" fill="currentColor"/></symbol>
+    <symbol id="s-tt" viewBox="0 0 32 32"><circle cx="13" cy="20" r="5" fill="none" stroke="currentColor" stroke-width="3"/><line x1="18" y1="20" x2="18" y2="6" stroke="currentColor" stroke-width="3" stroke-linecap="square"/><path d="M18 6 c0 4 3 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"/></symbol>
+    <symbol id="s-pi" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 27 L17 14" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="square"/><circle cx="16" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="https://designdock.protonweb.hu/wp-content/uploads/2026/03/designdock-logo-sotet.svg" alt="Designdock"/>
+    </a>
+    <button class="nav-toggle" aria-label="menu" onclick="document.querySelector('.nav').classList.toggle('open')">MENU /+/</button>
+    <nav class="nav">
+      <a href="rolam.html">Rólam</a>
+      <a href="szolgaltatasok.html" class="active">Szolgáltatások</a>
+      <a href="referenciak.html">Referenciák</a>
+      <a href="publikaciok.html">Publikációk</a>
+      <a href="kapcsolat.html">Kapcsolat</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">// Designdock</a> &nbsp;/&nbsp; Szolgáltatások</div>
+    <h1 class="page-title">Amiben <span class="accent">segíthetek.</span></h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="services-grid service-list">
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-tervezes"/></svg></div>
+          <span class="service-num">01</span>
+        </div>
+        <h3 class="service-title">Lakberendezési tervezés</h3>
+        <p class="service-desc">A teljes folyamat átgondolt, szakmai vezetéssel. Ideális választás, ha szeretne részt venni a kreatív döntésekben, de a tervezés irányítását és a kivitelezés teljes koordinálását szakértőre bízná. Elfoglalt embereknek, családoknak, teljes felújításokhoz vagy több helyiséget érintő projektekhez ajánlott, amikor fontos, hogy a folyamat az első lépéstől a megvalósításig kézben tartott legyen.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-tanacsadas"/></svg></div>
+          <span class="service-num">02</span>
+        </div>
+        <h3 class="service-title">Lakberendezői tanácsadás</h3>
+        <p class="service-desc">Határozott válaszok, amikor gyors döntésre van szükség. A 60 perces személyes, helyszíni konzultáció azoknak szól, akik egyes kérdésekben bizonytalanok. A falszínektől és világítási megoldásoktól a térszervezésen át a bútorválasztásig célzott, szakmai iránymutatást adok, hogy az otthon funkcionálisan átgondolt és harmonikus legyen.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-tavtervezes"/></svg></div>
+          <span class="service-num">03</span>
+        </div>
+        <h3 class="service-title">Távtervezés</h3>
+        <p class="service-desc">Ugyanaz a szakmai figyelem, személyes jelenlét nélkül. Azoknak ajánlott, akikkel a földrajzi távolság miatt nem tudok személyesen találkozni, mégis átgondolt, működőképes tervet szeretnének. Az online egyeztetések mentén a megvalósítás történhet önállóan vagy helyi kivitelező bevonásával. Rugalmas, költségtudatos megoldás egy-két helyiség, fürdőszoba vagy konyha megújításához is.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-online"/></svg></div>
+          <span class="service-num">04</span>
+        </div>
+        <h3 class="service-title">Online tanácsadás</h3>
+        <p class="service-desc">Gyors szakmai segítség, amikor azonnali válaszokra van szükség. Ha bizonytalan egyes döntésekben, vagy a kivitelező sürgető választ vár olyan kérdésben, amelyben nem biztos, online konzultáció keretében célzott válaszokat és egyértelmű szakmai iránymutatást kap. Ideális választás falszínek, burkolatok, lámpatestek vagy bútor-elrendezés előtti bizonytalanság esetén.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-kivitelezes"/></svg></div>
+          <span class="service-num">05</span>
+        </div>
+        <h3 class="service-title">Generálkivitelezés</h3>
+        <p class="service-desc">A lakások és családi házak tervezését követően a megvalósítás teljes folyamatát is végigkísérem, tapasztalt kivitelező csapatommal együtt. A szakipari munkákat összehangoltan, pontos ütemezéssel szervezzük a bontástól egészen a kulcsrakész átadásig, így a vállalt határidők és a minőségi kivitelezés minden esetben biztosított. Célunk, hogy a megtervezett tér pontosan úgy valósuljon meg, ahogyan azt közösen elképzeltük – kompromisszumok nélkül.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-head">
+          <div class="service-icon"><svg><use href="#i-kapcsolat"/></svg></div>
+          <span class="service-num">06</span>
+        </div>
+        <h3 class="service-title">Kapcsolat</h3>
+        <p class="service-desc">Szolgáltatásaim között megtalálja azt a támogatást, amelyre éppen szüksége van. Az „Írjon nekem" gomb használatával vegye fel velem a kapcsolatot, hogy közösen átgondoljuk az Ön projektjét.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>// Designdock</h4>
+        <p class="footer-desc">Átgondolt lakberendezési tervezés – hogy az otthon ne csak szép, hanem jól működő tér is legyen.</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <a class="contact-line" href="mailto:info@designdock.hu">info@designdock.hu</a>
+        <a class="contact-line" href="tel:+36702743188">+36 70 274 3188</a>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg><use href="#s-fb"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg><use href="#s-ig"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg><use href="#s-tt"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg><use href="#s-pi"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="rolam.html">Rólam</a></li>
+          <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
+          <li><a href="referenciak.html">Referenciák</a></li>
+          <li><a href="publikaciok.html">Publikációk</a></li>
+          <li><a href="kapcsolat.html">Kapcsolat</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Jog</h4>
+        <ul>
+          <li><a href="#">Adatvédelem</a></li>
+          <li><a href="#">Impresszum</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © designdock.hu | A weboldalon található képi és szöveges tartalmak Fest Krisztina kizárólagos tulajdonát képezik, azok előzetes írásbeli engedély nélkül nem használhatók fel.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
